@@ -1,0 +1,856 @@
+body {
+    width: 100%;
+    height: 200vh;
+    background-color: whitesmoke;
+    border: 0px;
+    padding: 0px;
+    margin: 0px;
+}
+
+.krona-one-regular {
+    font-family: "Krona One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.literata {
+    font-family: "Literata", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.sarala-regular {
+    font-family: "Sarala", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* começo header */
+.container1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+        "Logo barra menu"
+        ". . ."
+        ". . .";
+    background-image: url(tobias-keller-73F4pKoUkM0-unsplash\ 1.png);
+    width: 100%;
+    height: 30vh;
+    padding-top: 3vh;
+
+}
+
+.barra2>* {
+    height: 5vh;
+    width: 5vh;
+    margin-left: 2%;
+    border-radius: 60px;
+    background-color: rgba(9, 3, 197, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+
+
+}
+
+.barra2:hover {
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+.Logo {
+    grid-area: Logo;
+    width: 12vh;
+    height: 12vh;
+    margin-left: 30%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    border-radius: 20%;
+}
+.Logo> * {
+    width: 12vh;
+    height: 12vh;
+}
+.barra2 {
+    grid-area: barra;
+
+    height: 6vh;
+    width: 59vh;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    border-radius: 50px;
+    align-items: center;
+    display: flex;
+}
+
+.menu {
+    grid-area: menu;
+
+    height: 6vh;
+    width: 30%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    border-radius: 50px;
+    align-items: center;
+    margin-left: 10vw;
+    display: flex;
+    gap: 5px;
+}
+
+.btnmenu {
+    height: 5vh;
+    width: 5vh;
+
+    margin-left: 3%;
+    border-radius: 50PX;
+    background: rgba(3, 197, 39, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    align-items: center;
+    justify-content: center;
+
+}
+
+.btnmenu:hover {
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+.img-btn {
+    display: flex;
+
+    max-width: 3.5vh;
+    max-height: 3.5vh;
+    margin-top: 0.93vh;
+    margin-left: 0.4vw;
+
+}
+
+h1 {
+    font-family: "Krona One", sans-serif;
+    color: #16BC21;
+    font-size: 8vh;
+    margin-left: 3vw;
+}
+
+/* fim header */
+h3 {
+    background-color: rgba(9, 3, 197, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    text-align: center;
+
+    font-family: "Krona One", sans-serif;
+    font-size: 36px;
+    color: #FFFFFF;
+    border-radius: 42px;
+    padding: 2vh;
+    margin-left: 0vw;
+}
+
+.container {  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 0.3fr 1.7fr;
+  grid-auto-columns: 1fr;
+  gap: 40px 20px;
+  grid-auto-flow: row;
+ 
+  align-self: center;
+  width: 80vw;
+  height: 220vh;
+  justify-self: center;
+  margin-top: 10vh;
+  padding: 10vh;
+}
+
+
+.foto { grid-area: 1 / 1 / 2 / 2; 
+background-image: url(foto.pagina.png);
+width: 70vh;
+height: 60vh;
+background-position: center;
+background-repeat: no-repeat;
+background-size: contain;}
+
+.preco { grid-area: 1 / 2 / 2 / 3; 
+width: 70vh;
+height: 60vh;
+padding: 4vh;
+;}
+#nomept2{
+    font-family: "Krona One", sans-serif;
+    size: 40px;
+    font-size: 6vh;
+    
+}
+#info{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+
+    margin-top: 20vh;
+    flex-direction: column;
+align-content: center;
+gap: 30px;
+
+}
+#valor{
+  font-size: 7vh;
+      font-family: "Krona One", sans-serif;
+      font-weight: bold;
+        
+}
+#valor>*{
+    font-size: 2vh;
+    margin-top: 1vh;
+ 
+}
+#comprar{
+    background-color: rgba(9, 3, 197, 0.6);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     text-align: center;
+     border-radius: 50px;
+    width: 30%;
+    height: 6vh;
+    padding-top: 2vh;
+        font-family: "Krona One", sans-serif;
+        color: whitesmoke;
+        font-size: 3vh;
+        display: flex;
+      
+        justify-content: center;
+
+}
+#comprar:hover{
+    transform: scale(1.15);
+    transition: 0.3s ease;
+}
+.fotos { grid-area: 2 / 1 / 3 / 2; 
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 200%;
+
+    gap: 30px;
+    margin-top: -16vh;
+}
+.fotos>*{
+    width: 30%;
+    height: 100%;
+    border-radius: 50px;
+}
+.fotos>*:hover{
+    transform: scale(1.15);
+    transition: 0.3s ease;
+}
+#pdt1{
+    background-image: url(ruthson-zimmerman-Ws4wd-vJ9M0-unsplash\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 30%;
+    height: 100%;
+    background-size: contain;
+ 
+}
+#pdt2{
+    background-image: url(fabrizio-conti-kXVogATbFgA-unsplash\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 30%;
+    height: 100%;
+    background-size: contain;
+}
+#pdt3{
+    background-image: url(foto.pagina.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 30%;
+    height: 100%;
+    background-size: contain;
+
+}
+.nada { grid-area: 2 / 2 / 3 / 3; }
+
+.avaliacao { grid-area: 3 / 1 / 4 / 2; 
+width: 100%;
+height: 100%;
+background-color: lime;
+border-radius: 50px;
+background-image: url(john-rodenn-castillo-eluzJSfkNCk-unsplash\ 1.png);
+display: flex;
+flex-direction: column;
+gap: 30px;
+padding-left: 14%;
+padding-top: 10%;}
+.comentario{
+    width: 84%;
+    height: 26%;
+    background: rgba(255, 255, 255, 0.15);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     backdrop-filter: blur(8px);
+    border-radius: 30px;
+}
+.comentario:hover{
+    transform: scale(1.1);
+    transition: 0.3s ease;
+}
+.cabecalho{
+    width: 95%;
+    max-width: 100%;
+    height: 30%;
+
+    padding-top: 3%;
+    padding-left: 5%;
+ display: flex;
+ flex-direction: row;
+ gap: 20px;
+}
+.perfil{
+    width: 9vh;
+    height: 9vh;
+    background-color: greenyellow;
+    border-radius: 50px;
+    background-image: url(3d_avatar_8.png);
+    background-position: center;
+}
+.perfil:hover{
+    transform: scale(1.3);
+    transition: 0.3s ease;
+}
+.nome{
+      font-family: "Krona One", sans-serif;
+       font-size: 3.5vh;
+       color: white;
+       font-weight: bold;
+       margin-top: 2vh;
+}
+.estrela{
+    width: 10vw;
+    height: 4vh;
+ object-fit: contain;
+ background-image: url(Vector.svg);
+ background-size: 94%;
+ background-repeat: no-repeat;
+ background-position: center;
+margin-top: 3%;
+}
+.coment{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2vh;
+    color: white;
+    margin-left: 2vw;
+    margin-top: 2vh;
+}
+.descricao { grid-area: 3 / 2 / 4 / 3; 
+margin-left: 4vw;
+padding: 3vh;
+padding-left: 6vw;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 4vh;
+color: black;
+font-weight: bolder;}
+.descricao>h1{
+    color: black;
+    font-size: 6vh;
+}
+
+/*colar em todos*/
+.pagina-carrinho{
+    width: 36vw;
+height: 80vh;
+    background: rgba(255, 255, 255, 0.35);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     backdrop-filter: blur(2px);
+display: none;
+position: fixed;
+justify-content: center;
+align-content: center;
+align-self: center;
+top: 0;
+
+border-radius: 50px;
+padding: 2vh;
+padding-bottom: 2vh;
+padding-right: 2vh;
+right: 0;
+}
+#abrirpopup{
+        height: 5vh;
+     width: 5vh;
+
+    padding: 0px;
+     border-radius: 50PX;
+     background: rgba(3, 197, 39, 0.3);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     text-align: center;
+}
+.pagina-carrinho:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+#sair{
+min-width: 4vh;
+max-height: 5vh;
+padding-top: 3vh;
+padding-left: 3vh;
+padding-right: 2vh;
+padding-bottom: 1vh;
+margin-left: 1vw;
+margin-top: 0.5vh;
+background-color: rgba(9, 3, 197, 0.8);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+border-radius: 50px;
+}
+#sair:hover{
+      transform: scale(1.3);
+    transition: 0.3s ease;
+}
+.carrinho {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+    padding: 2vh;
+}
+    
+.p1 {
+    grid-column: span 2 / span 2;
+    width: 30vw;
+    height: 20vh;
+    padding-bottom: 4vh;
+    border-radius: 50px;
+    padding: 2vh;
+        background: rgba(255, 255, 255, 0.6);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+}
+#img-pt1{
+    height: 100%;
+    width: 50%;
+    background-image: url(jeroen-den-otter-2b0JeJTEclQ-unsplash\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50px;
+}
+.p1>h3{
+  justify-self: right;
+  align-self: flex-start;
+  display: flex;
+  margin-top: -21vh;
+padding: 0px;
+padding: 1vh;
+padding: 2vh;
+}
+#nomept{
+    text-align: center;
+    margin-left: 11vw;
+margin-top: -6vh;
+font-family: "Krona One", sans-serif;
+font-size: 3vh;
+font-weight: bolder;
+color: #2e2e2e;
+}
+#precopt{
+      text-align: center;
+    margin-left: 10vw;
+margin-top: 9vh;
+font-family: "Krona One", sans-serif;
+font-size: 3vh;
+font-weight: bolder;
+color: #2e2e2e;
+}
+.p2 {
+    grid-column: span 2 / span 2;
+    grid-row-start: 2;
+      width: 30vw;
+    height: 20vh;
+    padding-bottom: 4vh;
+    border-radius: 50px;
+    padding: 2vh;
+        background: rgba(255, 255, 255, 0.6);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     margin-bottom: 6vh;
+}
+#img-pt2{
+    height: 100%;
+    width: 50%;
+    background-image: url(mitra-jml-vPVBZxfyHOQ-unsplash\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50px;
+}
+.p2>h3{
+  justify-self: right;
+  align-self: flex-start;
+  display: flex;
+  margin-top: -21vh;
+padding: 0px;
+padding: 1vh;
+padding: 2vh;
+}
+
+.cupom {
+    grid-column: span 2 / span 2;
+    grid-row-start: 3;
+    width: 30vw;
+    height: 6vh;
+  background: rgba(255, 255, 255, 0.6);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     border-radius: 50px;
+     font-size: 4vh;
+     margin-bottom: -4vh;
+     padding-bottom: 0px;
+     color: #2e2e2e;
+  
+}
+
+
+.prr {
+    
+    width: 13vw;
+    height: 6vh;
+    grid-row-start: 4;
+    background: rgba(255, 255, 255, 0.8);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     border-radius: 50px;
+     margin-top: -3vh;
+    
+}
+#precofim{
+     text-align: center;
+margin-top: 1vh;
+font-family: "Krona One", sans-serif;
+font-size: 3vh;
+font-weight: bolder;
+color: #2e2e2e;
+}
+.fim {
+    grid-row-start: 4;
+}
+ #finalizar2{
+    width: 13vw;
+    height: 6vh;
+    grid-row-start: 4;
+      background-color: rgba(9, 3, 197, 0.8);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     border-radius: 50px;
+     margin-top: -3vh;
+        text-align: center;
+
+display: flex;
+align-items: center;
+justify-content: center;
+font-family: "Krona One", sans-serif;
+font-size: 3vh;
+font-weight: bolder;
+color: #2e2e2e;
+ } 
+ #finalizar2:hover{
+  transform: scale(1.3);
+    transition: 0.3s ease;
+ }
+ @keyframes aparecer { 
+    from{ transform: scale(0.8); opacity: 0;}
+    to { transform: scale(1); opacity: 1;}
+ }
+ /* abrir busca */
+ .div5 {
+     grid-column: span 3 / span 3;
+     background-color: palevioletred;
+     height: 6vh;
+     width: 50%;
+     background: rgba(255, 255, 255, 0.15);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     border-radius: 50px;
+     align-items: center;
+     display: flex;
+ }
+ .div5:hover{
+     transform: scale(1.2);
+    transition: 0.3s ease;
+    
+ }
+ .pesquisa {  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.3fr 0.3fr 2.4fr;
+  grid-auto-columns: 1fr;
+  gap: 40px 20px;
+  grid-auto-flow: row;
+ background: rgba(255, 255, 255, 0.15);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  width: 50vw;
+  height: 50vh;
+  z-index: 900000;
+  position: fixed;
+  margin-top: 60vh;
+  margin-left: -80vw;
+  border-radius: 50px;
+  backdrop-filter: blur(8px);
+
+}
+.pesquisa:hover{
+     transform: scale(1)
+}
+.txt1 { grid-area: 1 / 1 / 2 / 2; 
+      font-family: "Krona One", sans-serif;
+      color: whitesmoke;
+      text-align: center;
+      font-size: 4vh;
+      margin-top: 1.4vh;
+      margin-bottom: -2vh;
+}
+#sairpsq{
+    width: 5vh;
+    height: 5vh;
+    background-color: rgba(9, 3, 197, 0.8);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+     border-radius: 50px;
+     margin-left: 1vw;
+     text-align: center;
+  
+}
+#sairpsq:hover{
+    transform: scale(1.3);
+    transition: 0.3s ease;
+}
+.barra { grid-area: 2 / 1 / 3 / 2; 
+width: 100%;
+height:  6vh;
+margin-top: -0.4vh;
+display: flex;
+justify-content: center;
+align-content: center;}
+
+.barra:hover{
+    transform: scale(1);
+}
+#barra-pesquisa{
+width: 80%;
+border-radius: 50px;
+height: 100%;
+ background: rgba(255, 255, 255, 0.6);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  
+}
+#barra-pesquisa:hover{
+    transform: scale(1.1);
+    transition: 0.3s ease;
+}
+.prdt { grid-area: 3 / 1 / 4 / 2; 
+width: 100%;
+height: 100%;
+
+display: flex;
+justify-content: center;
+align-content: center;
+gap: 4%;
+margin-top: -1vh;
+}
+.foto-pesquisa{
+    height: 100%;
+    width: 26%;
+    background-repeat: no-repeat;
+    background-image: url(foto-pesquisa.png);
+    background-position: center;
+    border-radius: 30;
+}
+.foto-pesquisa:hover{
+    transform: scale(1.1);
+    transition: 0.3s ease;
+}
+
+/* começo footer*/
+h2 {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    text-align: center;
+    color: white;
+    font-size: 6vh;
+    font-family: "Literata", serif;
+
+
+    margin-right: 1000%;
+    padding: 4vh;
+    padding-top: 0vh;
+    padding-bottom: 0vh;
+    border-radius: 50px;
+}
+
+#pt1 {
+    margin-top: 30vh;
+    width: 100%;
+    height: 30vh;
+    background-image: url(nick-fewings-wyJ6aIxt5qg-unsplash\ 1.png);
+    display: flex;
+    align-items: center;
+
+
+}
+
+#pt1>* {
+    font-family: "Krona One", sans-serif;
+    margin-top: 6vh;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#contato {
+    padding: 0px;
+    position: relative;
+}
+
+#contato>h2 {
+    font-size: 3vh;
+    width: 20vw;
+    height: 12vh;
+    text-align: left;
+    margin-top: -1vh;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    text-align: center;
+    color: white;
+    font-family: "Krona One", sans-serif;
+    padding-top: 4%;
+    padding-left: 10%;
+    text-align: left;
+
+
+}
+div>h3{
+    max-width: 10vw;
+    align-self: center;
+    
+}
+#vermais{
+    margin: auto;
+ 
+}
+#contato>h2>#email>* {
+    font-size: 2vh;
+    width: 14vw;
+    height: 5vh;
+    margin-top: 2vh;
+    margin-left: -1vw;
+    background-color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    text-align: center;
+    color: #000;
+    font-family: "Krona One", sans-serif;
+
+    padding-left: 1vw;
+    text-align: left;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+
+#botao {
+
+    width: 2.5vw;
+    height: 1vh;
+    margin-left: 15vw;
+    margin-top: -5.5vh;
+    background-color: rgba(9, 3, 197, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#pt2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+    background-color: #020012;
+    width: 99.2vw;
+    height: 37vh;
+}
+
+#icones {
+    width: 16vw;
+    height: 5vh;
+
+    margin-bottom: 0px;
+    margin-top: 13vh;
+    margin-left: 3vw;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#marca {
+    grid-column-start: 1;
+    grid-row-start: 2;
+    color: #16BC21;
+    font-family: "Krona One", sans-serif;
+    font-size: 13vh;
+    margin-left: 3vw;
+    margin-top: -10vh;
+}
+
+.texto1 {
+    grid-column-start: 2;
+    grid-row-start: 1;
+    height: 28vh;
+    width: 30vw;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 5vh;
+    margin-top: 1vh;
+    font-weight: bolder;
+    padding-top: 2vh;
+}
+
+.texto2 {
+    grid-column-start: 3;
+    grid-row-start: 1;
+    height: 28vh;
+    width: 30vw;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 5vh;
+    margin-top: 1vh;
+    font-weight: bolder;
+    padding-top: 2vh;
+
+}
+
+.formulario:hover {
+    transform: scale(1.15);
+    transition: 0.3s ease;
+}
+
+h3:hover {
+    transform: scale(1.15);
+    transition: 0.3s ease;
+}
+
+/* fim footer */
